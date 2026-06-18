@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_reg1_logistic_oud",
+  "source_file": "Final_regression.sas",
+  "source_blob_sha": "de0adc888ff165149e0237b7646ddcb154a043a0",
+  "source_commit": "1d7d35a14e5932d7855d8d8c909da98744560872",
+  "tier": "real_data",
+  "notes": "Regression 1 (adjusted risk of OUD) from Final_regression.sas: PROC LOGISTIC CLASS/MODEL/ODS SELECT kept verbatim. The DMLocal source table is replaced by a self-contained 90-row inline sample (DATALINES) with matching columns/types; site-specific ODS PDF and PROC PRINTTO log plumbing omitted so the model runs standalone."
+}

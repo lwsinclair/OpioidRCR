@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_threshold_logmask",
+  "source_file": "Final_rewrite_log.sas",
+  "source_blob_sha": "0d6cdc75ff8e5cf6b94da2b9848939811b4940b5",
+  "source_commit": "1d7d35a14e5932d7855d8d8c909da98744560872",
+  "tier": "real_data",
+  "notes": "%createThreshOldCat macro (threshold-to-category binning via %if/%eval range tests) plus the INDEXW/SCAN/COUNTW/SUBSTR/TRANWRD cell-masking DATA step from Final_rewrite_log.sas. No external files: the captured .log is replaced by a few inline sample NOTE lines so the masking logic runs standalone. The symbolic '&' AND operator was written with the AND keyword."
+}

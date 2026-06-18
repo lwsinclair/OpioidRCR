@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_dx_profiling_sql",
+  "source_file": "table_profiling.sas",
+  "source_blob_sha": "e3c9db435fdfda110a6020c90597354ab0fc30d0",
+  "source_commit": "1d7d35a14e5932d7855d8d8c909da98744560872",
+  "tier": "real_data",
+  "notes": "%dxprofiling macro from table_profiling.sas: PROC SQL inner join of the flat file to the diagnosis table on PATID, count(dx) grouped/ordered by frequency, then a DATA step masking cells below the low-cell-count threshold (freq -> .t). Macro body and the ALL-sub-population call kept; DMLocal/INDATA replaced by self-contained inline samples; DRNOC output library redirected to WORK. The DX_TYPE column reference was lowercased to dx_type to match the column as loaded."
+}

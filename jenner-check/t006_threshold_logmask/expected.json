@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T12:44:11.015276Z",
+  "_captured_run_id": "r_019edac27f38780386df1b2aa0c94ff2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: THRESHOLDCAT resolves to 11-20",
+    "NOTE: Wrote masked (3 rows",
+    "NOTE: Wrote _log"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

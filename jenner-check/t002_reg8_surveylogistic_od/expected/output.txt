@@ -1,0 +1,85 @@
+                                        Regression 8: Adjusted risk of overdose.                                        
+
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Clusters             30
+  Number of Observations         90
+  Number of Events               22
+  Number of Non-Events           68
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         87.5254
+  AIC                      117.5254
+  SC                       155.0226
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|
+----------------------------------------------------------------------------
+Intercept                  -0.290459                                        
+OPIOID_PRESCRIPTION_0.0       -0.490665                                        
+OPIOID_PRESCRIPTION_1.0        0.198830  84912469.508240      0.0000      1.0000
+BINARY_RACE_0.0            -0.691741                                        
+BINARY_RACE_1.0             0.400829  1936938.671466      0.0000      1.0000
+BINARY_SEX_0.0              0.136090  7371384.965525      0.0000      1.0000
+BINARY_SEX_1.0             -0.432878                                        
+BINARY_HISPANIC_0.0        -0.718415  36187131.314374     -0.0000      1.0000
+BINARY_HISPANIC_1.0         0.416238  38523301.350520      0.0000      1.0000
+AgeAsOfJuly1               -0.001000        0.014098     -0.0709      0.9439
+EVENTYEAR_2015.0            0.495640  18274077.467141      0.0000      1.0000
+EVENTYEAR_2016.0           -0.279462                                        
+EVENTYEAR_2017.0           -0.511285                                        
+OD_PRE_PRIOR_NOTINC_CY_0.0       -0.394482                                        
+OD_PRE_PRIOR_NOTINC_CY_1.0        0.098384                                        
+----------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+OPIOID_PRESCRIPTION_0.0          0.6122
+OPIOID_PRESCRIPTION_1.0          1.2200
+BINARY_RACE_0.0               0.5007
+BINARY_RACE_1.0               1.4931
+BINARY_SEX_0.0                1.1458
+BINARY_SEX_1.0                0.6486
+BINARY_HISPANIC_0.0           0.4875
+BINARY_HISPANIC_1.0           1.5162
+AgeAsOfJuly1                  0.9990
+EVENTYEAR_2015.0              1.6415
+EVENTYEAR_2016.0              0.7562
+EVENTYEAR_2017.0              0.5997
+OD_PRE_PRIOR_NOTINC_CY_0.0          0.6740
+OD_PRE_PRIOR_NOTINC_CY_1.0          1.1034
+------------------------------------
+
+               Exponentiated Parameter Estimates
+
+Parameter                   Estimate   Exp(Estimate)
+------------------------------------------------------
+Intercept                  -0.290459        0.747920
+OPIOID_PRESCRIPTION_0.0       -0.490665        0.612219
+OPIOID_PRESCRIPTION_1.0        0.198830        1.219975
+BINARY_RACE_0.0            -0.691741        0.500703
+BINARY_RACE_1.0             0.400829        1.493061
+BINARY_SEX_0.0              0.136090        1.145785
+BINARY_SEX_1.0             -0.432878        0.648640
+BINARY_HISPANIC_0.0        -0.718415        0.487525
+BINARY_HISPANIC_1.0         0.416238        1.516246
+AgeAsOfJuly1               -0.001000        0.999001
+EVENTYEAR_2015.0            0.495640        1.641549
+EVENTYEAR_2016.0           -0.279462        0.756190
+EVENTYEAR_2017.0           -0.511285        0.599724
+OD_PRE_PRIOR_NOTINC_CY_0.0       -0.394482        0.674029
+OD_PRE_PRIOR_NOTINC_CY_1.0        0.098384        1.103387
+------------------------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      72.2
+  Percent Discordant      27.8
+  c Statistic           0.7219

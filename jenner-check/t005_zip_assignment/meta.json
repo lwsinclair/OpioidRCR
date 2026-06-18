@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_zip_assignment",
+  "source_file": "AdHocQueries/Zip code assignment.sas",
+  "source_blob_sha": "245537fa47ca3c9e86d0f18a358fd7011d499a62",
+  "source_commit": "1d7d35a14e5932d7855d8d8c909da98744560872",
+  "tier": "real_data",
+  "notes": "Most-common-zip-per-provider from AdHocQueries/Zip code assignment.sas: PROC SQL count(facility_location) grouped/ordered by descending count, then a FIRST.providerid BY-group step selecting the top zip per provider. INDATA.encounter replaced by a self-contained inline sample; the per-year (year(admit_date)) split is omitted so the assignment runs standalone."
+}

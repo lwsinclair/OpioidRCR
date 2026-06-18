@@ -1,0 +1,40 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library DMLOCAL assigned path=..
+NOTE: Library INDATA assigned path=..
+NOTE: DATA dmlocal.opioid_flat_file
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote dmlocal.opioid_flat_file (30 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA indata.diagnosis
+
+NOTE: Processing inline DATALINES (59 lines)
+
+NOTE: Read 59 rows from DATALINES.
+NOTE: Wrote indata.diagnosis (59 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table profiling_dx_all created.
+NOTE: PROC SQL statement used.
+NOTE: DATA profiling_dx_all
+
+
+NOTE: Read 59 rows from profiling_dx_all.
+NOTE: Wrote profiling_dx_all (59 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Top diagnosis codes - ALL sub-population (low cells masked).
+NOTE: PROC PRINT data=profiling_dx_all
+
+NOTE: PROC PRINT completed: 59 observations printed, 3 variables

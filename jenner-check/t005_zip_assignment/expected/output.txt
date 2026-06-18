@@ -1,0 +1,16 @@
+                                         Most common facility zip per provider                                          
+
+
+comzip  facility_location  providerid
+------  -----------------  ----------
+     3  10002                       1
+     3  10002                       2
+     4  94110                       3
+     3  10002                       4
+     2  94103                       5
+     3  10002                       6
+     2  10002                       7
+     4  10001                       8
+     5  94103                       9
+     2  10002                      10
+

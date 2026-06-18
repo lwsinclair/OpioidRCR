@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_reg8_surveylogistic_od",
+  "source_file": "regression.sas",
+  "source_blob_sha": "98ba6254307702cb0861b79aeb9d8ae09754ca4a",
+  "source_commit": "1d7d35a14e5932d7855d8d8c909da98744560872",
+  "tier": "real_data",
+  "notes": "Regression 8 (adjusted risk of overdose) from regression.sas: PROC SURVEYLOGISTIC with CLASS reference levels, CLUSTER PATID, and MODEL with EXPB/LINK=LOGIT kept faithful. The clustered opioid_sort source is replaced by a self-contained 90-row inline sample with repeated PATID values; ODS PDF / PROC PRINTTO and ODS OUTPUT (site-specific paths) omitted."
+}

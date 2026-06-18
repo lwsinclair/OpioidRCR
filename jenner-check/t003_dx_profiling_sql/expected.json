@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T12:37:07.327088Z",
+  "_captured_run_id": "r_019edabbed8a72e3ac45f519364ef9ba",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table profiling_dx_all created.",
+    "NOTE: Wrote dmlocal.opioid_flat_file (30 rows",
+    "NOTE: Wrote indata.diagnosis"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

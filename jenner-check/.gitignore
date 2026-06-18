@@ -1,0 +1,6 @@
+# Runner-generated response captures (not bundle content)
+*_response.json
+response.json
+# Discarded bundle: summary aggregation depends on PROC SQL inline labels +
+# nmiss(), which the runner could not execute; left on disk, not shipped.
+t004_summary_table_agg/

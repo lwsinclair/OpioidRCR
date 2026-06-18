@@ -1,0 +1,30 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library INDATA assigned path=..
+NOTE: DATA indata.encounter
+
+NOTE: Processing inline DATALINES (38 lines)
+
+NOTE: Read 38 rows from DATALINES.
+NOTE: Wrote indata.encounter (38 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table want created.
+NOTE: PROC SQL statement used.
+NOTE: DATA want1
+
+
+NOTE: Read 16 rows from want.
+NOTE: Wrote want1 (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Most common facility zip per provider.
+NOTE: PROC PRINT data=want1
+
+NOTE: PROC PRINT completed: 10 observations printed, 3 variables

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T12:32:13.974857Z",
+  "_captured_run_id": "r_019edab7988c7fc1a89f22e62b36e4b2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SURVEYLOGISTIC completed.",
+    "NOTE: Using Python statsmodels",
+    "NOTE: Wrote opioid_sort (90 rows"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
